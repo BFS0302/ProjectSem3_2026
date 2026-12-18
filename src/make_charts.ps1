@@ -1,5 +1,5 @@
 $ErrorActionPreference = "Stop"
-$root = "C:\Users\lenovo\Desktop\ProjectSem3_2025"
+$root = "C:\Users\lenovo\Desktop\ProjectSem3_2026"
 $data = Join-Path $root "data"
 $fig  = Join-Path $root "figures"
 if (-not (Test-Path $fig)) { New-Item -ItemType Directory -Path $fig | Out-Null }

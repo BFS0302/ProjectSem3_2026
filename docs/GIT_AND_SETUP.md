@@ -48,12 +48,12 @@
 
 ### 第 2 步：安装 Git（如果电脑还没有）
 - Windows：到 https://git-scm.com/download/win 下载安装，一路点 Next 即可。
-- 装完后，在桌面项目文件夹 `ProjectSem3_2025` 上按住 Shift + 鼠标右键 → 选"在此处打开 PowerShell 窗口"（Open PowerShell window here）。
+- 装完后，在桌面项目文件夹 `ProjectSem3_2026` 上按住 Shift + 鼠标右键 → 选"在此处打开 PowerShell 窗口"（Open PowerShell window here）。
 - 下面每条命令**逐条输入、回车执行**。每敲完几条就截一次图（或最后 `git log --oneline` 截一张总图）——这就是作业要的"你自己使用远程仓库的 Git 命令历史"证据。
 
 ```bash
 # 进入项目文件夹（若已在文件夹里打开 PowerShell，可跳过）
-cd "C:/Users/lenovo/Desktop/ProjectSem3_2025"
+cd "C:/Users/lenovo/Desktop/ProjectSem3_2026"
 
 git init
 git config user.name  "你的GitHub用户名"
