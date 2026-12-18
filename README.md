@@ -1,4 +1,4 @@
-# ProjectSem3_2025
+# ProjectSem3_2026
 
 **Using Agile with Raspberry Pi and Sensors for Humidity Trend Modeling and Prediction**
 
@@ -16,7 +16,7 @@ descriptive analysis, a linear-regression baseline and a lightweight LSTM for a
 ## Layout
 
 ```
-ProjectSem3_2025/
+ProjectSem3_2026/
 ├── src/
 │   ├── generate_data.py     # simulated sensor acquisition -> data/raw.csv
 │   ├── pipeline.py          # denoise, normalise, stats, ridge + LSTM, metrics

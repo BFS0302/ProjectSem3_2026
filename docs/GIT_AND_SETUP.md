@@ -36,15 +36,15 @@
 
 ## Part B. Create the repository and push (do this yourself, keep screenshots)
 
-远程仓库名称**必须**是 `ProjectSem3_2025`。The remote repository **must** be named `ProjectSem3_2025`.
+远程仓库名称**必须**是 `ProjectSem3_2026`。The remote repository **must** be named `ProjectSem3_2026`.
 
 ### 第 1 步：注册账号、建空仓库
 1. 打开 https://github.com，用邮箱注册一个免费账号并登录。
 2. 点右上角 `+` → `New repository`。
-3. Repository name 填 **`ProjectSem3_2025`**（一字不差）。
+3. Repository name 填 **`ProjectSem3_2026`**（一字不差）。
 4. 选 **Public**（公开）。
 5. **不要**勾选 "Add a README file"、不要加 licence、不要加 .gitignore —— 保持空仓库，这样第一次推送最干净。
-6. 点 `Create repository`。页面会显示一串以 `https://github.com/你的用户名/ProjectSem3_2025.git` 开头的地址，**复制备用**。
+6. 点 `Create repository`。页面会显示一串以 `https://github.com/你的用户名/ProjectSem3_2026.git` 开头的地址，**复制备用**。
 
 ### 第 2 步：安装 Git（如果电脑还没有）
 - Windows：到 https://git-scm.com/download/win 下载安装，一路点 Next 即可。
@@ -59,7 +59,7 @@ git init
 git config user.name  "你的GitHub用户名"
 git config user.email "你的注册邮箱"
 
-git remote add origin https://github.com/你的用户名/ProjectSem3_2025.git
+git remote add origin https://github.com/你的用户名/ProjectSem3_2026.git
 git branch -M main
 ```
 
@@ -98,7 +98,7 @@ git log --oneline
 把输出截图，贴到报告附录 B；或者直接截 GitHub 网页的 `Commits` 页面，同样有效。
 
 ### 第 5 步：把仓库地址填进封面
-把 `https://github.com/你的用户名/ProjectSem3_2025.git` 替换封面里红色的 `[TO BE FILLED]`（GitHub URL 那一行）。
+把 `https://github.com/你的用户名/ProjectSem3_2026.git` 替换封面里红色的 `[TO BE FILLED]`（GitHub URL 那一行）。
 
 ---
 
